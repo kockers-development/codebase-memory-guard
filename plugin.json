@@ -1,0 +1,25 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "codebase-memory-guard",
+  "displayName": "Codebase Memory Guard",
+  "version": "1.0.0",
+  "description": "Не даёт агенту читать крупный проект (от 20 исходных файлов) без индекса в codebase-memory-mcp и добавляет скилл /codebase-memory.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Kockers Development",
+    "url": "https://github.com/kockers-development"
+  },
+  "homepage": "https://github.com/kockers-development/codebase-memory-guard",
+  "repository": "https://github.com/kockers-development/codebase-memory-guard",
+  "license": "MIT",
+  "skills": "skills",
+  "hooks": "hooks.json",
+  "keywords": [
+    "plugin",
+    "hook",
+    "antigravity",
+    "codebase-memory",
+    "graph",
+    "guard"
+  ]
+}

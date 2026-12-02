@@ -1,0 +1,16 @@
+{
+  "name": "@kockers-development/codebase-memory-guard",
+  "version": "1.0.0",
+  "description": "Хук и скилл для Antigravity: требует проиндексировать крупный проект в codebase-memory-mcp перед чтением и поиском кода",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "npm run build && npm test"
+  }
+}
